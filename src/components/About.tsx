@@ -16,7 +16,7 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 animate-in fade-in slide-in-from-left duration-700">
             <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              Why Choose TPS?
+              Why Choose TSP?
             </h2>
             <p className="text-lg text-muted-foreground">
               We are a passionate team of developers, designers, and digital marketers committed to delivering exceptional results. Our mission is to help businesses thrive in the digital landscape through innovative solutions and cutting-edge technology.
